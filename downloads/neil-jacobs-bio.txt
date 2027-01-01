@@ -23,6 +23,3 @@ Nostr: https://njump.me/npub10ua5vjul7d3rvvzg2psvhk36w7gpx8zn8xncqw773l4hnf0pkp4
 FOMO21: https://fomo21.com
 Proof of Conference: https://proofofconference.com
 The Sovereign Summit: https://thesovereignsummit.com
-
-TODO
-- Add a high-resolution headshot pack for press.
