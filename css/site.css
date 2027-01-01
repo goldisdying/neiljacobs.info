@@ -187,16 +187,6 @@ a.btn-primary {
   border: 1px solid var(--line);
 }
 .portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.portrait figcaption {
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 14px;
-  padding: 10px 12px;
-  background: rgba(8, 8, 7, 0.78);
-  border-radius: 10px;
-  font-size: 0.85rem;
-}
 
 /* SECTIONS */
 .section { padding: 84px 0; }
