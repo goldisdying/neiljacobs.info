@@ -18,11 +18,12 @@ Links
 Site: https://neiljacobs.info
 X: https://x.com/NeilJacobs
 Instagram: https://www.instagram.com/therealneiljacobs
-LinkedIn: https://www.linkedin.com/in/neiljacobs
+LinkedIn: https://www.linkedin.com/in/neiljacobs/
+Nostr: https://njump.me/npub10ua5vjul7d3rvvzg2psvhk36w7gpx8zn8xncqw773l4hnf0pkp4qccymjg
 FOMO21: https://fomo21.com
 Proof of Conference: https://proofofconference.com
 The Sovereign Summit: https://thesovereignsummit.com
 
 TODO
 - Add a high-resolution headshot pack for press.
-- Confirm current Instagram, LinkedIn, and Nostr follower counts before publishing those numbers in a media kit.
+- Confirm the current Instagram follower count. The public Instagram page could not be read on 2027-01-01.

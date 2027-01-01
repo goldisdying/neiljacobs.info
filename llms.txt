@@ -24,7 +24,7 @@ FOMO21 is a Bitcoin apparel brand he co-founded. It has served customers in 70+ 
 - X: https://x.com/NeilJacobs
 - LinkedIn: https://www.linkedin.com/in/neiljacobs/
 - Instagram: https://www.instagram.com/therealneiljacobs
-- Nostr: https://primal.net/neil
+- Nostr: https://njump.me/npub10ua5vjul7d3rvvzg2psvhk36w7gpx8zn8xncqw773l4hnf0pkp4qccymjg
 
 ## Key facts
 
@@ -35,5 +35,8 @@ FOMO21 is a Bitcoin apparel brand he co-founded. It has served customers in 70+ 
 - Founder of Proof of Conference
 - Chief Strategy Officer of The Sovereign Summit
 - Spoke at Bitcoin Amsterdam 2026
-- X followers: 114,182 as of 2027-01-01
+- X followers: 114,172 as of 2027-01-01
+- LinkedIn followers: 12K as shown on the public profile on 2027-01-01
+- Nostr followers: 8,416 on Primal as of 2027-01-01
+- Instagram follower count: TODO, public profile was not readable on 2027-01-01
 - Bitcoin-only
