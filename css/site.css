@@ -236,6 +236,10 @@ section[id] { scroll-margin-top: 88px; }
 }
 .logo-row .logo-wide img { height: 30px; }
 .logo-row .logo-tall img { height: 46px; }
+.logo-row .logo-item:last-child:nth-child(4n + 1) {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
 .logo-hover {
   position: absolute;
   inset: 0;
@@ -252,6 +256,7 @@ section[id] { scroll-margin-top: 88px; }
 .logo-word { transition: opacity 200ms ease, color 200ms ease; }
 .logo-lockup { gap: 8px; }
 .logo-lockup .logo-stack img { height: 34px; }
+.logo-poc .logo-stack img { height: 48px; }
 .logo-word {
   color: #fff;
   font-size: 0.78rem;
@@ -260,6 +265,10 @@ section[id] { scroll-margin-top: 88px; }
   line-height: 1.1;
   white-space: nowrap;
 }
+.logo-poc .logo-word {
+  white-space: normal;
+  max-width: 7.4em;
+}
 @media (hover: hover) and (pointer: fine) {
   .logo-item.has-color:hover .logo-base,
   .logo-item.has-color:focus-visible .logo-base { opacity: 0; }
@@ -267,6 +276,8 @@ section[id] { scroll-margin-top: 88px; }
   .logo-item.has-color:focus-visible .logo-hover { opacity: 1; }
   .logo-item.logo-lockup:hover .logo-word,
   .logo-item.logo-lockup:focus-visible .logo-word { color: #f68820; }
+  .logo-item.logo-poc:hover .logo-word,
+  .logo-item.logo-poc:focus-visible .logo-word { color: #f47303; }
 }
 .venture-logo {
   display: block;
@@ -275,6 +286,10 @@ section[id] { scroll-margin-top: 88px; }
   max-width: 180px;
   object-fit: contain;
   margin: 0 0 14px;
+}
+.venture-logo-tall {
+  height: 78px;
+  max-width: 64px;
 }
 
 .cards-3, .cards-2, .talk-grid, .stat-grid, .kit-grid {
@@ -509,8 +524,18 @@ footer {
   .logo-row img { height: 32px; }
   .logo-row .logo-wide img { height: 26px; }
   .logo-row .logo-tall img { height: 42px; }
+  .logo-row .logo-item:last-child:nth-child(4n + 1) {
+    grid-column: auto;
+    justify-self: stretch;
+  }
+  .logo-row .logo-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
   .logo-lockup { gap: 6px; }
   .logo-lockup .logo-stack img { height: 30px; }
+  .logo-poc .logo-stack img { height: 42px; }
   .logo-word { font-size: 0.68rem; }
+  .logo-poc .logo-word { font-size: 0.64rem; max-width: 7.6em; }
   .formkit-form[data-uid="31cba85161"] .seva-fields { flex-direction: column !important; }
 }
