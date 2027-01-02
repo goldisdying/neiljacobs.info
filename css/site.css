@@ -226,6 +226,8 @@ section[id] { scroll-margin-top: 88px; }
 }
 .logo-row .logo-wide img { height: 30px; }
 .logo-row .logo-tall img { height: 46px; }
+.logo-row .logo-summit img { height: 60px; }
+.logo-row .logo-summit { min-height: 76px; }
 .logo-row .logo-item:last-child:nth-child(4n + 1) {
   grid-column: 1 / -1;
   justify-self: center;
@@ -280,6 +282,11 @@ section[id] { scroll-margin-top: 88px; }
 .venture-logo-tall {
   height: 78px;
   max-width: 64px;
+}
+.venture-logo-summit {
+  width: min(100%, 348px);
+  height: auto;
+  max-width: 100%;
 }
 
 .cards-3, .cards-2, .talk-grid, .stat-grid, .kit-grid {
@@ -507,6 +514,8 @@ footer {
   .logo-row img { height: 32px; }
   .logo-row .logo-wide img { height: 26px; }
   .logo-row .logo-tall img { height: 42px; }
+  .logo-row .logo-summit img { height: 52px; }
+  .logo-row .logo-summit { min-height: 64px; }
   .logo-row .logo-item:last-child:nth-child(4n + 1) {
     grid-column: auto;
     justify-self: stretch;
