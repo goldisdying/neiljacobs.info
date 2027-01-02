@@ -75,8 +75,28 @@ button, input, select, textarea { font: inherit; }
   justify-content: space-between;
   gap: 24px;
 }
+.logo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
 .logo img { height: 28px; width: auto; }
 .logo picture { display: flex; }
+.logo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #fff;
+  -webkit-mask: url("/images/logos/neil-jacobs.png") center / contain no-repeat;
+  mask: url("/images/logos/neil-jacobs.png") center / contain no-repeat;
+  transition: background-color 200ms ease;
+  pointer-events: none;
+}
+.logo img { opacity: 0; }
+.logo:focus-visible::after { background-color: var(--accent); }
+@media (hover: hover) and (pointer: fine) {
+  .logo:hover::after { background-color: var(--accent); }
+}
 .nav-links {
   display: flex;
   align-items: center;
@@ -271,14 +291,26 @@ section[id] { scroll-margin-top: 88px; }
   .logo-item.logo-poc:hover .logo-word,
   .logo-item.logo-poc:focus-visible .logo-word { color: #f47303; }
 }
+#ventures .card {
+  display: flex;
+  flex-direction: column;
+}
+.venture-logo-slot {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  margin: 0 0 14px;
+}
+.venture-logo-slot picture { display: block; max-width: 100%; }
 .venture-logo {
   display: block;
   width: auto;
   height: 34px;
   max-width: 180px;
   object-fit: contain;
-  margin: 0 0 14px;
+  margin: 0;
 }
+#ventures .card .text-link { margin-top: auto; }
 .venture-logo-tall {
   height: 78px;
   max-width: 64px;
@@ -306,6 +338,7 @@ section[id] { scroll-margin-top: 88px; }
   padding: 22px;
 }
 .card p { color: var(--muted); margin: 0 0 16px; }
+.card a { color: var(--accent); }
 .card a.text-link, .text-link { color: var(--accent); font-weight: 700; text-decoration: none; }
 .text-link:hover { text-decoration: underline; }
 
