@@ -338,7 +338,8 @@ section[id] { scroll-margin-top: 88px; }
   padding: 22px;
 }
 .card p { color: var(--muted); margin: 0 0 16px; }
-.card a { color: var(--accent); }
+.card a:not(.btn) { color: var(--accent); }
+.card a.btn-primary { color: var(--accent-ink); }
 .card a.text-link, .text-link { color: var(--accent); font-weight: 700; text-decoration: none; }
 .text-link:hover { text-decoration: underline; }
 
